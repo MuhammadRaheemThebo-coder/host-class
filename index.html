@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THEBO — Books & Everything Between the Lines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo">
+      <span class="mark">THEBO</span>
+      <span class="sub mono">Books &amp; Everything Between</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#everything">Everything Else</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <button class="cart-btn" id="cartBtn">CART · <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:64px;">
+  <div class="hero-copy">
+    <span class="eyebrow mono">An independent bookshop, est. in the margins</span>
+    <h1>Read the <em>whole</em><br>page — not just<br>the headline.</h1>
+    <p>New releases, secondhand finds, and the odd curious object we couldn't resist stocking. Pull a spine below to start browsing, or wander in — the kettle's usually on.</p>
+    <div class="cta-row">
+      <a href="#shop" class="btn-primary">Browse the shelves</a>
+      <a href="#visit" class="btn-ghost">Where to find us →</a>
+    </div>
+  </div>
+  <div class="shelf">
+    <div class="spines" id="shelfSpines"></div>
+    <div class="shelf-caption">tap a spine — each one jumps to a shelf below</div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="section-head">
+    <div>
+      <span class="num mono">01 / Shop</span>
+      <h2>On the shelf this week</h2>
+      <p>A rotating stack, chosen by whoever's behind the counter. Filter by shelf.</p>
+    </div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div class="book-grid" id="bookGrid"></div>
+</section>
+
+<section class="everything" id="everything">
+  <div class="section-head">
+    <div>
+      <span class="num mono">02 / Everything Else</span>
+      <h2>The "and everything" part</h2>
+      <p>Because a bookshop is never just books.</p>
+    </div>
+  </div>
+  <div class="misc-grid" id="miscGrid"></div>
+</section>
+
+<section id="visit">
+  <div class="visit">
+    <div class="visit-block">
+      <span class="mono label">Visit</span>
+      <h3>A shop you can actually walk into</h3>
+      <p>We're a small storefront with creaky floors and a cat named Endpaper who has opinions about where you sit. Come browse — no purchase required, though the coffee corner does take tips.</p>
+      <ul class="hours-list">
+        <li><span>Mon – Fri</span><span>10:00 – 19:00</span></li>
+        <li><span>Saturday</span><span>10:00 – 20:00</span></li>
+        <li><span>Sunday</span><span>12:00 – 17:00</span></li>
+      </ul>
+    </div>
+    <div class="visit-block">
+      <span class="mono label">Order Ahead</span>
+      <h3>Ring, request, reserve</h3>
+      <p>Looking for something specific? Tell us the title and we'll hold it at the counter, hunt it down from a fellow dealer, or admit defeat honestly — no wild goose chases promised, but we'll try.</p>
+      <ul class="hours-list">
+        <li><span>Reserve &amp; collect</span><span>same day</span></li>
+        <li><span>Special order</span><span>3–10 days</span></li>
+        <li><span>Sourcing rare copies</span><span>ask us</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="newsletter">
+    <h3>One email a week. No spoilers, mostly.</h3>
+    <form onsubmit="event.preventDefault(); showToast('Subscribed — welcome in.'); this.reset();">
+      <input type="email" placeholder="you@somewhere.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Marginalia Books</span>
+  <span class="mono">Shelved with care, not with algorithms</span>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
